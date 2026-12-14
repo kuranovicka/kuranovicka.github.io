@@ -1,0 +1,11 @@
+[
+  {
+    "slug": "Between-covers",
+    "naziv": "Between covers",
+    "verzija": "3.5",
+    "opis": "This tool is used to clean up and process the text of books, especially older scans and poorly converted files.\r\nIt supports the TXT, DOCX, DOC, PDF, EPUB, HTML, and MD formats, and you can save the result as TXT, DOCX, or MD.\r\nIt is primarily designed for screen reader users.\r\n\r\nOva alatka služi za čišćenje i obradu tekstualnih knjiga, posebno starijih skenova i loše konvertovanih datoteka.\r\nPodržava formate TXT, DOCX, DOC, PDF, EPUB, HTML i MD, a rezultat možeš sačuvati kao TXT, DOCX ili MD.\r\nPre svega je namenjena korisnicima čitača ekrana.",
+    "repo": "https://github.com/kuranovicka/Between-covers",
+    "fajlovi": [{"ime": "!Readme.zip", "url": "https://github.com/kuranovicka/Between-covers/releases/download/v3.5/Readme.zip"}, {"ime": "BetweenCovers_Installer.zip", "url": "https://github.com/kuranovicka/Between-covers/releases/download/v3.5/BetweenCovers_Installer.zip"}, {"ime": "BetweenCovers_Portable.zip", "url": "https://github.com/kuranovicka/Between-covers/releases/download/v3.5/BetweenCovers_Portable.zip"}],
+    "slike": ["https://raw.githubusercontent.com/kuranovicka/Between-covers/main/screenshots/01_glavni_prozor.png", "https://raw.githubusercontent.com/kuranovicka/Between-covers/main/screenshots/02_podesavanja_deo_1.png", "https://raw.githubusercontent.com/kuranovicka/Between-covers/main/screenshots/02_podesavanja_deo_2.png"]
+  }
+]
