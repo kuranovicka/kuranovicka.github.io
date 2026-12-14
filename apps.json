@@ -1,8 +1,8 @@
 [
   {
     "slug": "GH-programs",
-    "naziv": "GH programs",
-    "verzija": "1.1",
+    "naziv": "GH-programs",
+    "verzija": "1.0",
     "opis": "\r\nGH Programs is a tool that makes it easier to publish and manage applications and repositories on GitHub through a personal account.\r\nIt is designed for screen reader users, though other users can use it as well.\r\n\r\nGH Programs je alatka koja nam olakšava postavljanje i upravljanje aplikacijama i repozitorijumima na GitHub sajtu preko ličnog naloga.\r\nNamenjena je korisnicima čitača ekrana, ali je i ostali korisnici mogu koristiti.\r\n",
     "repo": "https://github.com/kuranovicka/GH-programs",
     "fajlovi": [{"ime": "!Readme.zip", "url": "https://github.com/kuranovicka/GH-programs/releases/download/v1.1/Readme.zip"}, {"ime": "GHPrograms_1.1_Setup.zip", "url": "https://github.com/kuranovicka/GH-programs/releases/download/v1.1/GHPrograms_1.1_Setup.zip"}, {"ime": "GHPrograms_Portable.zip", "url": "https://github.com/kuranovicka/GH-programs/releases/download/v1.1/GHPrograms_Portable.zip"}],
