@@ -1,5 +1,14 @@
 [
   {
+    "slug": "Accounting",
+    "naziv": "Accounting",
+    "verzija": "6.0",
+    "opis": "Accounting 6.0 is a comprehensive offline desktop application for managing accounting records, invoices, salaries, VAT, depreciation, and other business documents organized by categories and folders.\r\nIt includes invoice due-date reminders, yearly and VAT summaries, a built-in calculator, smart field autocomplete, automatic backups, light and dark themes, optional sound feedback, and document export to TXT, CSV, XLSX, DOCX, PDF, and JSON.\r\nThe interface is available in English, German, Serbian, and Croatian.\r\nThis application is primarily designed for screen reader users, with full keyboard navigation and shortcuts, while remaining convenient for all other users as well.\r\n\r\nKnjigovodstvo 6.0 je sveobuhvatna offline desktop aplikacija za vođenje knjigovodstvene evidencije, ulaznih i izlaznih faktura, plata, PDV-a, amortizacije i drugih poslovnih dokumenata organizovanih po kategorijama i fasciklama.\r\nSadrži podsetnik za rokove plaćanja faktura, godišnje i PDV preglede, ugrađeni kalkulator, pametnu auto-dopunu polja, automatsko pravljenje rezervnih kopija, svetlu i tamnu temu, opcione zvučne signale i izvoz dokumenata u TXT, CSV, XLSX, DOCX, PDF i JSON formate.\r\nInterfejs programa je dostupan na engleskom, nemačkom, srpskom i hrvatskom jeziku.\r\nAplikacija je pre svega namenjena korisnicima čitača ekrana, uz potpuno upravljanje tastaturom i prečicama, ali je mogu koristiti i svi ostali korisnici.",
+    "repo": "https://github.com/kuranovicka/Accounting",
+    "fajlovi": [{"ime": "!Readme.zip", "url": "https://github.com/kuranovicka/Accounting/releases/download/v6.0/Readme.zip"}, {"ime": "Accounting_Installer.zip", "url": "https://github.com/kuranovicka/Accounting/releases/download/v6.0/Accounting_Installer.zip"}, {"ime": "Accounting_Portable.zip", "url": "https://github.com/kuranovicka/Accounting/releases/download/v6.0/Accounting_Portable.zip"}],
+    "slike": ["https://raw.githubusercontent.com/kuranovicka/Accounting/main/screenshots/01_glavni_prozor.png", "https://raw.githubusercontent.com/kuranovicka/Accounting/main/screenshots/02_dokumenti_fakture.png", "https://raw.githubusercontent.com/kuranovicka/Accounting/main/screenshots/03_forma_faktura.png", "https://raw.githubusercontent.com/kuranovicka/Accounting/main/screenshots/04_podesavanja.png"]
+  },
+  {
     "slug": "Github-programi",
     "naziv": "Github programi",
     "verzija": "1.0",
